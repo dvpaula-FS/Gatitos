@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Familia Gatuna - Mallow, Domingo y Curry</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts para un toque tierno -->
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- NAVBAR BOOTSTRAP -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">🐾 Familia Gatuna</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Familia gatuna</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#historias">Cómo llegaron a nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#fotos">Fotitos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header class="hero-cats text-center py-5 bg-white">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Nuestra Vida con Gatos</h1>
+            <p class="lead">Mallow, Domingo y Curry: los verdaderos dueños de la casa.</p>
+        </div>
+    </header>
+
+    <!-- LAYOUT PRINCIPAL CON CSS GRID -->
+    <div class="container main-grid my-5">
+        
+        <main class="content-area">
+            <h2 id="historias" class="mb-4 text-center">Nuestros Compañeros</h2>
+            
+            <!-- CONTENEDOR FLEXBOX PARA LAS TARJETAS -->
+            <section class="cats-flex-container">
+                
+                <!-- Tarjeta Mallow -->
+                <article class="cat-card card-mallow">
+                    <div class="img-container">
+                        <img src="ASSETS/IMG/mallow.jpg" alt="Mallow" class="img-fluid">
+                    </div>
+                    <div class="card-body-custom">
+                        <h3>Mallow</h3>
+                        <p>El 15 de febrero de 2021 llegó a nuestra familia tras verlo en un aviso de Twitter. Fue amor a primera vista.</p>
+                        <span class="badge rounded-pill bg-dark">Adoptado por Twitter</span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta Domingo -->
+                <article class="cat-card card-domingo">
+                    <div class="img-container">
+                        <img src="ASSETS/IMG/domingo.jpg" alt="Domingo" class="img-fluid">
+                    </div>
+                    <div class="card-body-custom">
+                        <h3>Domingo</h3>
+                        <p>Hermano de Mallow. Estaban tan abrazados al momento de la adopción que decidimos no separarlos jamás. Lleva 5 años con nosotros.</p>
+                        <span class="badge rounded-pill bg-dark">El inseparable</span>
+                    </div>
+                </article>
+
+                <!-- Tarjeta Curry -->
+                <article class="cat-card card-curry">
+                    <div class="img-container">
+                        <img src="ASSETS/IMG/curry.jpg" alt="Curry" class="img-fluid">
+                    </div>
+                    <div class="card-body-custom">
+                        <h3>Curry</h3>
+                        <p>Llegó solito y muy flaco a nuestro patio pidiendo comida. Se ganó un espacio en nuestra casa y en nuestro corazón.</p>
+                        <span class="badge rounded-pill bg-dark">El visitante valiente</span>
+                    </div>
+                </article>
+
+            </section>
+        </main>
+
+        <!-- SIDEBAR (BARRA LATERAL) -->
+        <aside class="sidebar-info p-4">
+            <h4>¿Sabías qué?</h4>
+            <hr>
+            <p>Adoptar hermanos (como Mallow y Domingo) ayuda a que se mantengan activos y menos estresados.</p>
+            <div class="alert alert-success">💚 "Rescatar a Curry fue la mejor decisión".</div>
+        </aside>
+
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4">
+        <p>Hecho con amor para Mallow, Domingo y Curry &copy; 2026</p>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
